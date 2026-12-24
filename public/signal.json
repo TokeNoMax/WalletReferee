@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "generatedAt": "2026-12-23T14:44:20Z",
+  "generatedAt": "2026-12-24T14:44:38Z",
   "status": "ok",
   "entries": [
     {
@@ -8,27 +8,27 @@
       "symbol": "BTC",
       "signal": "HOLD",
       "confidence": 0.333,
-      "price": 46458.83685,
+      "price": 48450.339331,
       "reason": "RSI neutral; SMA20 slope down",
-      "timestamp": "2026-12-23T14:44:20Z"
+      "timestamp": "2026-12-24T14:44:37Z"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "signal": "HOLD",
       "confidence": 0.333,
-      "price": 1489.520126,
-      "reason": "RSI neutral; SMA20 slope down",
-      "timestamp": "2026-12-23T14:44:20Z"
+      "price": 1563.183927,
+      "reason": "RSI neutral; SMA20 slope up",
+      "timestamp": "2026-12-24T14:44:37Z"
     },
     {
       "id": "solana",
       "symbol": "SOL",
       "signal": "HOLD",
       "confidence": 0.333,
-      "price": 58.27936,
+      "price": 60.417679,
       "reason": "RSI neutral; SMA20 slope down",
-      "timestamp": "2026-12-23T14:44:20Z"
+      "timestamp": "2026-12-24T14:44:38Z"
     }
   ]
 }
